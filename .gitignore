@@ -1,0 +1,13 @@
+~/.aws
+/localstack/.env
+
+# Terraform
+**/.terraform/*
+!.terraform/plugins/
+.terraform.lock.hcl
+terraform.tfstate*
+*.tfstate
+*.tfstate.*
+
+# Provider cache
+.terraform/providers/

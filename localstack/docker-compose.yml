@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  localstack:
+    image: localstack/localstack:3.0.2
+    container_name: localstack
+    ports:
+      - "4566:4566"
+    env_file:
+      - path: ./default.env
+        required: true
+    volumes:
+      - "/var/run/docker.sock:/var/run/docker.sock"
